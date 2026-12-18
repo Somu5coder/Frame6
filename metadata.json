@@ -1,0 +1,6 @@
+{
+  "name": "Framecraft",
+  "description": "AI-directed kinetic video studio with multi-scene storyboards, voiceover narration, and browser video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
